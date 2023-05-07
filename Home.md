@@ -27,3 +27,4 @@
 - Tiene problemas para correr más de un escenario secuencialmente
 - Demasiadas dependencias necesitadas, incluso varias que no se utilizan si solo haces testing de aplicaciones web
 - Curva de aprendizaje lenta
+- Menos opciones para operar sobre HTML que cypress. No reconoce ciertos elementos que cypress sí.
