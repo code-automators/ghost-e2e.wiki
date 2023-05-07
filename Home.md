@@ -14,6 +14,7 @@
 #### Contras
 - Difícil trabajar con herramientas que utilicen frecuentemente funciones asíncronas que necesiten de awaits
 - Curva de aprendizaje mediana
+- No hay soporte para Given, When, Then sin herramientas externas. (Solo se pueden realizar comentarios)
 
 ### Kraken
 #### Pros
