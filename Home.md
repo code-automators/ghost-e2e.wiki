@@ -32,14 +32,14 @@
 ## Pros y contras de las herramientas de regresión visual 
 
 ### ResembleJS 
-#### Pros: 
+#### Pros
 - Identifica de manera rápida y precisa si ha habido cambios en la apariencia visual de la aplicación. 
 - Puede comparar imágenes de diferentes tamaños y formatos, lo que permite trabajar con diversas capturas de pantalla. 
 - Ofrece la posibilidad de establecer umbrales de diferencia, lo que ayuda a reducir los falsos positivos. 
 - Permite generar imágenes de diferencias para comprender visualmente los cambios en la aplicación. 
 - Es compatible con varias herramientas de automatización de pruebas, como Cypress y Puppeteer. 
 
-#### Contras: 
+#### Contras
 - Sensibilidad a cambios menores. 
 - Solo puede comparar dos imágenes a la vez, lo que puede ser una limitación si se desea comparar varias imágenes con un patrón común. 
 - La calidad de la imagen puede afectar la precisión de la comparación. 
@@ -47,7 +47,7 @@
 - Falta de documentación. 
 
 ### BackstopJS 
-#### Pros: 
+#### Pros
 - Fácil de usar y configurar, lo que hace que la automatización de pruebas de regresión visual. 
 - Generación de informes de las pruebas realizadas. 
 - Compatibilidad con múltiples navegadores y dispositivos. 
@@ -55,7 +55,7 @@
 - Enmascaramiento que permite a los usuarios excluir elementos específicos de la comparación de imágenes. 
 - Es escalable y puede utilizarse para pruebas de regresión visual en proyectos pequeños y grandes. 
 
-#### Contras: 
+#### Contras
 - Requiere cierta curva de aprendizaje al utilizarla por primera vez. 
 - Configuración inicial puede ser un poco complicada, especialmente si se tienen proyectos grandes o complejos.  
 - Crea una gran cantidad de archivos de imagen, lo que puede ocupar mucho espacio en el disco duro y aumentar el tiempo de ejecución de las pruebas. 
