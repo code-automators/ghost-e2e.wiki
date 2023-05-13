@@ -1,7 +1,7 @@
 # Pruebas automatizadas con Cypress y Kraken
-¡Bienvenidos a la Wiki de pruebas automatizadas E2E para la aplicación Ghost! En esta wiki encontrarás información detallada sobre las pruebas automatizadas realizadas en la aplicación Ghost, utilizando dos herramientas populares de pruebas E2E: Cypress y Kraken. En total, se llevaron a cabo 40 escenarios de prueba, 20 utilizando Cypress y 20 utilizando Kraken, para asegurar que la aplicación Ghost funcione de manera óptima y libre de errores.
+¡Bienvenidos a la Wiki de pruebas automatizadas E2E para la aplicación Ghost! En esta wiki encontrarás información detallada sobre las pruebas automatizadas realizadas en la aplicación Ghost, utilizando dos herramientas populares de pruebas E2E: Cypress y Kraken. En total, se llevaron a cabo 50 escenarios de prueba, 30 utilizando Cypress y 20 utilizando Kraken, para asegurar que la aplicación Ghost funcione de manera óptima y libre de errores. De los 20 escenarios realizados con Cypress inicialmente, 10 fueron modificados para la versión de Ghost 4.44.0 y posteriormente para realizar Visual Regression Testing entre versiones.
 
-## Pros y contras de cada Herramienta
+## Pros y contras de cada herramienta E2E
 
 ### Cypress
 #### Pros
@@ -28,3 +28,36 @@
 - Demasiadas dependencias necesitadas, incluso varias que no se utilizan si solo haces testing de aplicaciones web
 - Curva de aprendizaje lenta
 - Menos opciones para operar sobre HTML que cypress. No reconoce ciertos elementos que cypress sí.
+
+## Pros y contras de las herramientas de regresión visual 
+
+### ResembleJS 
+#### Pros: 
+- Identifica de manera rápida y precisa si ha habido cambios en la apariencia visual de la aplicación. 
+- Puede comparar imágenes de diferentes tamaños y formatos, lo que permite trabajar con diversas capturas de pantalla. 
+- Ofrece la posibilidad de establecer umbrales de diferencia, lo que ayuda a reducir los falsos positivos. 
+- Permite generar imágenes de diferencias para comprender visualmente los cambios en la aplicación. 
+- Es compatible con varias herramientas de automatización de pruebas, como Cypress y Puppeteer. 
+
+#### Contras: 
+- Sensibilidad a cambios menores. 
+- Solo puede comparar dos imágenes a la vez, lo que puede ser una limitación si se desea comparar varias imágenes con un patrón común. 
+- La calidad de la imagen puede afectar la precisión de la comparación. 
+- Requiere ser integrada en el código de prueba automatizado. 
+- Falta de documentación. 
+
+### BackstopJS 
+#### Pros: 
+- Fácil de usar y configurar, lo que hace que la automatización de pruebas de regresión visual. 
+- Generación de informes de las pruebas realizadas. 
+- Compatibilidad con múltiples navegadores y dispositivos. 
+- Integración con herramientas de automatización como Cucumber. 
+- Enmascaramiento que permite a los usuarios excluir elementos específicos de la comparación de imágenes. 
+- Es escalable y puede utilizarse para pruebas de regresión visual en proyectos pequeños y grandes. 
+
+#### Contras: 
+- Requiere cierta curva de aprendizaje al utilizarla por primera vez. 
+- Configuración inicial puede ser un poco complicada, especialmente si se tienen proyectos grandes o complejos.  
+- Crea una gran cantidad de archivos de imagen, lo que puede ocupar mucho espacio en el disco duro y aumentar el tiempo de ejecución de las pruebas. 
+- Posible necesidad de herramientas adicionales para poder ver las diferencias entre las imágenes. 
+- El proceso de comparación de imágenes puede ser lento en proyectos grandes con muchas páginas y/o elementos visuales complejos. 
