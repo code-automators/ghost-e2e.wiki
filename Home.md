@@ -99,7 +99,7 @@ Para la generación de datos a-priori, se utilizaron la creación arreglos de da
 | 70  | [A Priori] Agregar una bio válida                                                         |
 | 73  | [A Priori] Agregar una bio inválida                                                       |
 | 76  | [A Priori] Buscar en el sitio una página aleatoria                                        |
-| 79  | [A Priori] Configurar Dynamic Routing (ver entrada organising-content en Ghost)           |
+| 79  | [A Priori] Ingresar meta title inválido en general settings           |
 | 82  | [A Priori] Crear Page válida                                                              |
 | 85  | [A Priori] Crear Post válido                                                              |
 | 88  | [A Priori] Editar Page con título de más de 255 caracteres                                |
@@ -146,7 +146,7 @@ El API de Mockaroo permite generar datos realistas, lo que ahorra tiempo y esfue
 | 71  | [Pseudo Random] Agregar una bio válida                                                         |
 | 74  | [Pseudo Random] Agregar una bio inválida                                                       |
 | 77  | [Pseudo Random] Buscar en el sitio una página aleatoria                                        |
-| 80  | [Pseudo Random] Configurar Dynamic Routing (ver entrada organising-content en Ghost)           |
+| 80  | [Pseudo Random] Ingresar meta title inválido en general settings           |
 | 83  | [Pseudo Random] Crear Page válida                                                              |
 | 86  | [Pseudo Random] Crear Post válido                                                              |
 | 89  | [Pseudo Random] Editar Page con título de más de 255 caracteres                                |
@@ -192,7 +192,7 @@ Faker permite simular datos realistas y variados. Los datos generados con Faker 
 | 72  | [Random] Agregar una bio válida                                                         |
 | 75  | [Random] Agregar una bio inválida                                                       |
 | 78  | [Random] Buscar en el sitio una página aleatoria                                        |
-| 81  | [Random] Configurar Dynamic Routing (ver entrada organising-content en Ghost)           |
+| 81  | [Random] Ingresar meta title inválido en general settings           |
 | 84  | [Random] Crear Page válida                                                              |
 | 87  | [Random] Crear Post válido                                                              |
 | 90  | [Random] Editar Page con título de más de 255 caracteres                                |
