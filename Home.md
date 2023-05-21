@@ -164,48 +164,48 @@ El API de Mockaroo permite generar datos realistas, lo que ahorra tiempo y esfue
 Para la generación de datos aleatorios, se utilizó datos de faker, provistas propiamente por faker.js.
 Faker permite simular datos realistas y variados. Los datos generados con Faker son aleatorios pero siguen patrones y formatos coherentes, lo que facilita la creación de casos de prueba. Además, Faker proporciona una amplia gama de opciones para generar datos en diferentes idiomas, regiones y categorías. Sin embargo, cabe resaltar que a pesar de que los datos sigan patrones coherentes, puede llegar a darse la posibilidad que se genere un dato inválido ya que no tenemos mayor control (adicional a la categoría) sobre los datos producidos. Los casos que trabajaron la técnica de generación de datos aleatoria fueron:
 
-| ID  | ESCENARIO                                                                               |
-| :-- | :-------------------------------------------------------------------------------------- |
-| 3   | [Random] Login con ambas credenciales inválidas                                         |
-| 6   | [Random] Login con correo válido, password inválida                                     |
-| 9   | [Random] Login con credenciales inválidas, superando límites de caracteres              |
-| 12  | [Random] Crear nueva tag válida                                                         |
-| 15  | [Random] Intentar crear nueva tag inválida                                              |
-| 18  | [Random] Editar perfil válido                                                           |
-| 21  | [Random] Editar perfil inválido                                                         |
-| 24  | [Random] Editar settings generales válidos (publication info)                           |
-| 27  | [Random] Editar settings generales inválidos (publication info)                         |
-| 30  | [Random] Agregar code injection válido en header                                        |
-| 33  | [Random] Agregar code injection válido en footer                                        |
-| 36  | [Random] Agregar integración                                                            |
-| 39  | [Random] Agregar navegación                                                             |
-| 42  | [Random] Agregar navegación inválida                                                    |
-| 45  | [Random] Agregar a un post un author inexistente                                        |
-| 48  | [Random] Agregarle canonical URL de metadata inválida a un post                         |
-| 51  | [Random] Agregarle canonical URL de metadata válida a un post                           |
-| 54  | [Random] Editar un post con hora de publicación inválida                                |
-| 57  | [Random] Editar un post con hora de publicación válida                                  |
-| 60  | [Random] Crear member inválido                                                          |
-| 63  | [Random] Crear member válido                                                            |
-| 66  | [Random] Staff invite people inválido                                                   |
-| 69  | [Random] Staff invite people válido                                                     |
-| 72  | [Random] Agregar una bio válida                                                         |
-| 75  | [Random] Agregar una bio inválida                                                       |
-| 78  | [Random] Buscar en el sitio una página aleatoria                                        |
-| 81  | [Random] Ingresar meta title inválido en general settings           |
-| 84  | [Random] Crear Page válida                                                              |
-| 87  | [Random] Crear Post válido                                                              |
-| 90  | [Random] Editar Page con título de más de 255 caracteres                                |
-| 93  | [Random] Editar Post con Excerpt de más de 301 caracteres                               |
-| 96  | [Random] Agregar code injection válido en header desde la configuración de un post      |
-| 99  | [Random] Editar metadata de general settings (Validation Error)                         |
-| 102 | [Random] Editar metadata de general settings (Meta description excede 1000 caracteres ) |
-| 105 | [Random] Editar link de facebook de general settings válido                             |
-| 108 | [Random] Editar link de facebook de general settings inválido                           |
-| 111 | [Random] Editar usuario de twitter en general settings inválido                         |
-| 117 | [Random] Crear post con metatitle inválido                                              |
-| 119 | [Random] Cambio de contraseña con contraseñas distintas (Error)                         |
-| 120 | [Random] Hacer el sitio privado y cambiar por contraseña válida                         |
+| ID  | ESCENARIO                                                                               | SECCIÓN       |
+| :-- | :-------------------------------------------------------------------------------------- |---------------|
+| 3   | [Random] Login con ambas credenciales inválidas                                         | Login         |
+| 6   | [Random] Login con correo válido, password inválida                                     | Login         |
+| 9   | [Random] Login con credenciales inválidas, superando límites de caracteres              | Login         |
+| 12  | [Random] Crear nueva tag válida                                                         | Tags          |
+| 15  | [Random] Intentar crear nueva tag inválida                                              | Tags          |
+| 18  | [Random] Editar perfil válido                                                           | Profile       |
+| 21  | [Random] Editar perfil inválido                                                         | Profile       |
+| 24  | [Random] Editar settings generales válidos (publication info)                           | Settings      |
+| 27  | [Random] Editar settings generales inválidos (publication info)                         | Settings      |
+| 30  | [Random] Agregar code injection válido en header                                        | Code Injection|
+| 33  | [Random] Agregar code injection válido en footer                                        | Code Injection|
+| 36  | [Random] Agregar integración                                                            | Integraciones |
+| 39  | [Random] Agregar navegación                                                             | Navegación    |
+| 42  | [Random] Agregar navegación inválida                                                    | Navegación    |
+| 45  | [Random] Agregar a un post un author inexistente                                        | Posts         |
+| 48  | [Random] Agregarle canonical URL de metadata inválida a un post                         | Posts         |
+| 51  | [Random] Agregarle canonical URL de metadata válida a un post                           | Posts         |
+| 54  | [Random] Editar un post con hora de publicación inválida                                | Posts         |
+| 57  | [Random] Editar un post con hora de publicación válida                                  | Posts         |
+| 60  | [Random] Crear member inválido                                                          | Members       |
+| 63  | [Random] Crear member válido                                                            | Members       |
+| 66  | [Random] Staff invite people inválido                                                   | Members       |
+| 69  | [Random] Staff invite people válido                                                     | Members       |
+| 72  | [Random] Agregar una bio válida                                                         | Profile       |
+| 75  | [Random] Agregar una bio inválida                                                       | Profile       |
+| 78  | [Random] Buscar en el sitio una página aleatoria                                        | Pages         |
+| 81  | [Random] Ingresar meta title inválido en general settings                               | Settings      |
+| 84  | [Random] Crear Page válida                                                              | Pages         |
+| 87  | [Random] Crear Post válido                                                              | Posts         |
+| 90  | [Random] Editar Page con título de más de 255 caracteres                                | Pages         |
+| 93  | [Random] Editar Post con Excerpt de más de 301 caracteres                               | Posts         |
+| 96  | [Random] Agregar code injection válido en header desde la configuración de un post      | Code Injection|
+| 99  | [Random] Editar metadata de general settings (Validation Error)                         | Settings      |
+| 102 | [Random] Editar metadata de general settings (Meta description excede 1000 caracteres ) | Settings      |
+| 105 | [Random] Editar link de facebook de general settings válido                             | Settings      |
+| 108 | [Random] Editar link de facebook de general settings inválido                           | Settings      |
+| 111 | [Random] Editar usuario de twitter en general settings inválido                         | Settings      |
+| 117 | [Random] Crear post con metatitle inválido                                              | Posts         |
+| 119 | [Random] Cambio de contraseña con contraseñas distintas (Error)                         | Profile       |
+| 120 | [Random] Hacer el sitio privado y cambiar por contraseña válida                         | Settings      |
 
 
 
