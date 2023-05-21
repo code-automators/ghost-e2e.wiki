@@ -117,7 +117,18 @@ Los casos específicos realizados con esta técnica son los siguientes:
 
 #### Pool de datos (pseudo) aleatorio dinámico
 Para la generación de datos pseudo aleatorios, se utilizó la herramienta Mockaroo donde se crearon esquemas y endpoints de la API para cada uno de los casos de prueba trabajados con esta técnica. 
-El API de Mockaroo permite generar datos realistas, lo que ahorra tiempo y esfuerzo en la creación manual de conjuntos de datos de prueba. Además, es flexible y se integra fácilmente en flujos de trabajo. También ofrece opciones de personalización para adaptarse a los requisitos específicos de cada escenario, con lo cual nos permite establecer las reglas de cada caso para que cumpla con lo requerido por el contexto. Los casos de prueba que trabajaron un pool de datos pseudo aleatorio fueron:
+El API de Mockaroo permite generar datos realistas, lo que ahorra tiempo y esfuerzo en la creación manual de conjuntos de datos de prueba. Además, es flexible y se integra fácilmente en flujos de trabajo. También ofrece opciones de personalización para adaptarse a los requisitos específicos de cada escenario, con lo cual nos permite establecer las reglas de cada caso para que cumpla con lo requerido por el contexto. 
+
+Nuestro equipo creó un proyecto de Mockaroo donde se guardaron todos los esquemas y endpoints utilizados para cada uno de los casos, el proyecto se ve de la siguiente manera en la página de mockaroo:
+
+![image](https://github.com/code-automators/ghost-e2e/assets/31524106/7c6635ca-70a9-44fc-b458-9d3fee39cce4)
+
+Un ejemplo de cómo se ve uno de los muchos esquemas trabajados en esta técnica de pruebas se ve de la siguiente manera:
+
+![image](https://github.com/code-automators/ghost-e2e/assets/31524106/d49f8acb-4849-470d-9218-654a65bf1368)
+
+
+Los casos de prueba que trabajaron un pool de datos pseudo aleatorio fueron:
 
 | ID  | CASO                                                                                           | SECCIÓN       |
 | :-- | :--------------------------------------------------------------------------------------------- |---------------|
