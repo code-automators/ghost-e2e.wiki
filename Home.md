@@ -164,7 +164,7 @@ El API de Mockaroo permite generar datos realistas, lo que ahorra tiempo y esfue
 Para la generación de datos aleatorios, se utilizó datos de faker, provistas propiamente por faker.js.
 Faker permite simular datos realistas y variados. Los datos generados con Faker son aleatorios pero siguen patrones y formatos coherentes, lo que facilita la creación de casos de prueba. Además, Faker proporciona una amplia gama de opciones para generar datos en diferentes idiomas, regiones y categorías. Sin embargo, cabe resaltar que a pesar de que los datos sigan patrones coherentes, puede llegar a darse la posibilidad que se genere un dato inválido ya que no tenemos mayor control (adicional a la categoría) sobre los datos producidos. Los casos que trabajaron la técnica de generación de datos aleatoria fueron:
 
-| ID  | ESCENARIO                                                                               | SECCIÓN       |
+| ID  | CASO                                                                                    | SECCIÓN       |
 | :-- | :-------------------------------------------------------------------------------------- |---------------|
 | 3   | [Random] Login con ambas credenciales inválidas                                         | Login         |
 | 6   | [Random] Login con correo válido, password inválida                                     | Login         |
