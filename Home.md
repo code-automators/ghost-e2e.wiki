@@ -64,9 +64,55 @@
 
 ## Estrategias usadas
 
-Para el ejercicio de esta semana se plantearon 120 escenarios realizados con la herramienta de automatización Cypress con una distribución de técnicas de generación de datos, buscando utilizar las técnicas A-priori, Pseudo Random y Random, a continuación se detalla la distribución de escenarios utilizados:
+Para el ejercicio de esta semana se plantearon 120 casos de prueba que vienen de 40 escenarios previamente diseñados los cuales fueron realizados con la herramienta de automatización Cypress. 
+Para la mayoría de los escenarios se trabajaron técnicas de generación de datos, buscando utilizar las técnicas A-priori, Pseudo Random y Random, a continuación se detalla la distribución de escenarios utilizados:
 
 #### Pool de datos a-priori
 
-Para la generación de datos a-priori, se utilizó la creación arreglos de datos previamente construidos para los diferentes escenarios de prueba que se iban a realizar con esta técnica.
+Para la generación de datos a-priori, se utilizaron la creación arreglos de datos previamente construidos para los diferentes escenarios de prueba que se iban a realizar con esta técnica.
+
+| Escenarios                                                                     |
+| :----------------------------------------------------------------------------- |
+| Login con ambas credenciales inválidas                                         |
+| Login con correo válido, password inválida                                     |
+| Login con credenciales inválidas, superando límites de caracteres              |
+| Crear nueva tag válida                                                         |
+| Intentar crear nueva tag inválida                                              |
+| Editar perfil válido                                                           |
+| Editar perfil inválido                                                         |
+| Editar settings generales válidos (publication info)                           |
+| Editar settings generales inválidos (publication info)                         |
+| Agregar code injection válido en header                                        |
+| Agregar code injection válido en footer                                        |
+| Agregar integración                                                            |
+| Agregar navegación                                                             |
+| Agregar navegación inválida                                                    |
+| Agregar a un post un author inexistente                                        |
+| Agregarle canonical URL de metadata inválida a un post                         |
+| Agregarle canonical URL de metadata válida a un post                           |
+| Editar un post con hora de publicación inválida                                |
+| Editar un post con hora de publicación válida                                  |
+| Crear member inválido                                                          |
+| Crear member válido                                                            |
+| Staff invite people inválido                                                   |
+| Staff invite people válido                                                     |
+| Agregar una bio válida                                                         |
+| Agregar una bio inválida                                                       |
+| Buscar en el sitio una página aleatoria                                        |
+| Configurar Dynamic Routing (ver entrada organising-content en Ghost)           |
+| Crear Page válida                                                              |
+| Crear Post válido                                                              |
+| Editar Page con título de más de 255 caracteres                                |
+| Editar Post con Excerpt de más de 301 caracteres                               |
+| Agregar code injection válido en header desde la configuración de un post      |
+| Editar metadata de general settings (Validation Error)                         |
+| Editar metadata de general settings (Meta description excede 1000 caracteres ) |
+| Editar link de facebook de general settings válido                             |
+| Editar link de facebook de general settings inválido                           |
+| Editar usuario de twitter en general settings válido                           |
+| Editar usuario de twitter en general settings inválido                         |
+| Crear post con metatitle inválido                                              |
+| Login con credenciales válidas                                                 |
+
+
 
