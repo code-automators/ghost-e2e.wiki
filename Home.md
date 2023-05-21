@@ -69,7 +69,8 @@ Para la mayoría de los escenarios se trabajaron las tres técnicas de generaci�
 
 #### Pool de datos a-priori
 
-Para la generación de datos a-priori, se utilizó la creación de conjuntos de datos previamente construidos para los diferentes escenarios de prueba que se iban a realizar con esta técnica. Los casos específicos realizados con esta técnica son los siguientes:
+Para la generación de datos a-priori, se utilizó la creación de conjuntos de datos previamente construidos para los diferentes escenarios de prueba que se iban a realizar con esta técnica. Estos datos pregenerados se encuentran en la carpeta `src/cypressTests/cypress/e2e/dataGeneration/aprioriData`. Los datos específicos de cada caso se encuentran en el archivo de su sección respectiva.  
+Los casos específicos realizados con esta técnica son los siguientes:
 
 | ID  | CASO                                                                                      | SECCIÓN       |
 | :-- | :---------------------------------------------------------------------------------------- |---------------|
