@@ -71,94 +71,94 @@ Para la mayoría de los escenarios se trabajaron técnicas de generación de dat
 
 Para la generación de datos a-priori, se utilizó la creación de conjuntos de datos previamente construidos para los diferentes escenarios de prueba que se iban a realizar con esta técnica. Los casos específicos realizados con esta técnica son los siguientes:
 
-| ID  | CASO|
-| :-- | :---------------------------------------------------------------------------------------- |
-| 1   | [A Priori] Login con ambas credenciales inválidas                                         |
-| 4   | [A Priori] Login con correo válido, password inválida                                     |
-| 7   | [A Priori] Login con credenciales inválidas, superando límites de caracteres              |
-| 10  | [A Priori] Crear nueva tag válida                                                         |
-| 13  | [A Priori] Intentar crear nueva tag inválida                                              |
-| 16  | [A Priori] Editar perfil válido                                                           |
-| 19  | [A Priori] Editar perfil inválido                                                         |
-| 22  | [A Priori] Editar settings generales válidos (publication info)                           |
-| 25  | [A Priori] Editar settings generales inválidos (publication info)                         |
-| 28  | [A Priori] Agregar code injection válido en header                                        |
-| 31  | [A Priori] Agregar code injection válido en footer                                        |
-| 34  | [A Priori] Agregar integración                                                            |
-| 37  | [A Priori] Agregar navegación                                                             |
-| 40  | [A Priori] Agregar navegación inválida                                                    |
-| 43  | [A Priori] Agregar a un post un author inexistente                                        |
-| 46  | [A Priori] Agregarle canonical URL de metadata inválida a un post                         |
-| 49  | [A Priori] Agregarle canonical URL de metadata válida a un post                           |
-| 52  | [A Priori] Editar un post con hora de publicación inválida                                |
-| 55  | [A Priori] Editar un post con hora de publicación válida                                  |
-| 58  | [A Priori] Crear member inválido                                                          |
-| 61  | [A Priori] Crear member válido                                                            |
-| 64  | [A Priori] Staff invite people inválido                                                   |
-| 67  | [A Priori] Staff invite people válido                                                     |
-| 70  | [A Priori] Agregar una bio válida                                                         |
-| 73  | [A Priori] Agregar una bio inválida                                                       |
-| 76  | [A Priori] Buscar en el sitio una página aleatoria                                        |
-| 79  | [A Priori] Ingresar meta title inválido en general settings           |
-| 82  | [A Priori] Crear Page válida                                                              |
-| 85  | [A Priori] Crear Post válido                                                              |
-| 88  | [A Priori] Editar Page con título de más de 255 caracteres                                |
-| 91  | [A Priori] Editar Post con Excerpt de más de 301 caracteres                               |
-| 94  | [A Priori] Agregar code injection válido en header desde la configuración de un post      |
-| 97  | [A Priori] Editar metadata de general settings (Validation Error)                         |
-| 100 | [A Priori] Editar metadata de general settings (Meta description excede 1000 caracteres ) |
-| 103 | [A Priori] Editar link de facebook de general settings válido                             |
-| 106 | [A Priori] Editar link de facebook de general settings inválido                           |
-| 109 | [A Priori] Editar usuario de twitter en general settings válido                           |
-| 112 | [A Priori] Editar usuario de twitter en general settings inválido                         |
-| 115 | [A Priori] Crear post con metatitle inválido                                              |
-| 118 | [A Priori] Login con credenciales válidas                                                 |
+| ID  | CASO                                                                                      | SECCIÓN       |
+| :-- | :---------------------------------------------------------------------------------------- |---------------|
+| 1   | [A Priori] Login con ambas credenciales inválidas                                         | Login         |
+| 4   | [A Priori] Login con correo válido, password inválida                                     | Login         |
+| 7   | [A Priori] Login con credenciales inválidas, superando límites de caracteres              | Login         |
+| 10  | [A Priori] Crear nueva tag válida                                                         | Tags          |
+| 13  | [A Priori] Intentar crear nueva tag inválida                                              | Tags          |
+| 16  | [A Priori] Editar perfil válido                                                           | Profile       |
+| 19  | [A Priori] Editar perfil inválido                                                         | Profile       |
+| 22  | [A Priori] Editar settings generales válidos (publication info)                           | Settings      |
+| 25  | [A Priori] Editar settings generales inválidos (publication info)                         | Settings      |
+| 28  | [A Priori] Agregar code injection válido en header                                        | Code Injection|
+| 31  | [A Priori] Agregar code injection válido en footer                                        | Code Injection|
+| 34  | [A Priori] Agregar integración                                                            | Integraciones |
+| 37  | [A Priori] Agregar navegación                                                             | Navegación    |
+| 40  | [A Priori] Agregar navegación inválida                                                    | Navegación    |
+| 43  | [A Priori] Agregar a un post un author inexistente                                        | Posts         |
+| 46  | [A Priori] Agregarle canonical URL de metadata inválida a un post                         | Posts         |
+| 49  | [A Priori] Agregarle canonical URL de metadata válida a un post                           | Posts         |
+| 52  | [A Priori] Editar un post con hora de publicación inválida                                | Posts         |
+| 55  | [A Priori] Editar un post con hora de publicación válida                                  | Posts         |
+| 58  | [A Priori] Crear member inválido                                                          | Members       |
+| 61  | [A Priori] Crear member válido                                                            | Members       |
+| 64  | [A Priori] Staff invite people inválido                                                   | Members       |
+| 67  | [A Priori] Staff invite people válido                                                     | Members       |
+| 70  | [A Priori] Agregar una bio válida                                                         | Profile       |
+| 73  | [A Priori] Agregar una bio inválida                                                       | Profile       |
+| 76  | [A Priori] Buscar en el sitio una página aleatoria                                        | Pages         |
+| 79  | [A Priori] Ingresar meta title inválido en general settings                               | Settings      |
+| 82  | [A Priori] Crear Page válida                                                              | Pages         |
+| 85  | [A Priori] Crear Post válido                                                              | Posts         |
+| 88  | [A Priori] Editar Page con título de más de 255 caracteres                                | Pages         |
+| 91  | [A Priori] Editar Post con Excerpt de más de 301 caracteres                               | Post          |
+| 94  | [A Priori] Agregar code injection válido en header desde la configuración de un post      | Code Injection|
+| 97  | [A Priori] Editar metadata de general settings (Validation Error)                         | Settings      |
+| 100 | [A Priori] Editar metadata de general settings (Meta description excede 1000 caracteres ) | Settings      |
+| 103 | [A Priori] Editar link de facebook de general settings válido                             | Settings      |
+| 106 | [A Priori] Editar link de facebook de general settings inválido                           | Settings      |
+| 109 | [A Priori] Editar usuario de twitter en general settings válido                           | Settings      |
+| 112 | [A Priori] Editar usuario de twitter en general settings inválido                         | Settings      |
+| 115 | [A Priori] Crear post con metatitle inválido                                              | Posts         |
+| 118 | [A Priori] Login con credenciales válidas                                                 | Login         |
 
 #### Pool de datos (pseudo) aleatorio dinámico
 Para la generación de datos pseudo aleatorios, se utilizó la herramienta Mockaroo donde se crearon esquemas y endpoints de la API para cada uno de los casos de prueba trabajados con esta técnica. 
 El API de Mockaroo permite generar datos realistas, lo que ahorra tiempo y esfuerzo en la creación manual de conjuntos de datos de prueba. Además, es flexible y se integra fácilmente en flujos de trabajo. También ofrece opciones de personalización para adaptarse a los requisitos específicos de cada escenario, con lo cual nos permite establecer las reglas de cada caso para que cumpla con lo requerido por el contexto. Los casos de prueba que trabajaron un pool de datos pseudo aleatorio fueron:
 
-| ID  | CASO|
-| :-- | :--------------------------------------------------------------------------------------------- |
-| 2   | [Pseudo Random] Login con ambas credenciales inválidas                                         |
-| 5   | [Pseudo Random] Login con correo válido, password inválida                                     |
-| 8   | [Pseudo Random] Login con credenciales inválidas, superando límites de caracteres              |
-| 11  | [Pseudo Random] Crear nueva tag válida                                                         |
-| 14  | [Pseudo Random] Intentar crear nueva tag inválida                                              |
-| 17  | [Pseudo Random] Editar perfil válido                                                           |
-| 20  | [Pseudo Random] Editar perfil inválido                                                         |
-| 23  | [Pseudo Random] Editar settings generales válidos (publication info)                           |
-| 26  | [Pseudo Random] Editar settings generales inválidos (publication info)                         |
-| 29  | [Pseudo Random] Agregar code injection válido en header                                        |
-| 32  | [Pseudo Random] Agregar code injection válido en footer                                        |
-| 35  | [Pseudo Random] Agregar integración                                                            |
-| 38  | [Pseudo Random] Agregar navegación                                                             |
-| 41  | [Pseudo Random] Agregar navegación inválida                                                    |
-| 44  | [Pseudo Random] Agregar a un post un author inexistente                                        |
-| 47  | [Pseudo Random] Agregarle canonical URL de metadata inválida a un post                         |
-| 50  | [Pseudo Random] Agregarle canonical URL de metadata válida a un post                           |
-| 53  | [Pseudo Random] Editar un post con hora de publicación inválida                                |
-| 56  | [Pseudo Random] Editar un post con hora de publicación válida                                  |
-| 59  | [Pseudo Random] Crear member inválido                                                          |
-| 62  | [Pseudo Random] Crear member válido                                                            |
-| 65  | [Pseudo Random] Staff invite people inválido                                                   |
-| 68  | [Pseudo Random] Staff invite people válido                                                     |
-| 71  | [Pseudo Random] Agregar una bio válida                                                         |
-| 74  | [Pseudo Random] Agregar una bio inválida                                                       |
-| 77  | [Pseudo Random] Buscar en el sitio una página aleatoria                                        |
-| 80  | [Pseudo Random] Ingresar meta title inválido en general settings           |
-| 83  | [Pseudo Random] Crear Page válida                                                              |
-| 86  | [Pseudo Random] Crear Post válido                                                              |
-| 89  | [Pseudo Random] Editar Page con título de más de 255 caracteres                                |
-| 92  | [Pseudo Random] Editar Post con Excerpt de más de 301 caracteres                               |
-| 95  | [Pseudo Random] Agregar code injection válido en header desde la configuración de un post      |
-| 98  | [Pseudo Random] Editar metadata de general settings (Validation Error)                         |
-| 101 | [Pseudo Random] Editar metadata de general settings (Meta description excede 1000 caracteres ) |
-| 104 | [Pseudo Random] Editar link de facebook de general settings válido                             |
-| 107 | [Pseudo Random] Editar link de facebook de general settings inválido                           |
-| 110 | [Pseudo Random] Editar usuario de twitter en general settings válido                           |
-| 113 | [Pseudo Random] Editar usuario de twitter en general settings inválido                         |
-| 116 | [Pseudo Random] Crear post con metatitle inválido                                              |
+| ID  | CASO                                                                                           | SECCIÓN       |
+| :-- | :--------------------------------------------------------------------------------------------- |---------------|
+| 2   | [Pseudo Random] Login con ambas credenciales inválidas                                         | Login         |
+| 5   | [Pseudo Random] Login con correo válido, password inválida                                     | Login         |
+| 8   | [Pseudo Random] Login con credenciales inválidas, superando límites de caracteres              | Login         |
+| 11  | [Pseudo Random] Crear nueva tag válida                                                         | Tags          |
+| 14  | [Pseudo Random] Intentar crear nueva tag inválida                                              | Tags          |
+| 17  | [Pseudo Random] Editar perfil válido                                                           | Profile       |
+| 20  | [Pseudo Random] Editar perfil inválido                                                         | Profile       |
+| 23  | [Pseudo Random] Editar settings generales válidos (publication info)                           | Settings      |
+| 26  | [Pseudo Random] Editar settings generales inválidos (publication info)                         | Settings      |
+| 29  | [Pseudo Random] Agregar code injection válido en header                                        | Code Injection|
+| 32  | [Pseudo Random] Agregar code injection válido en footer                                        | Code Injection|
+| 35  | [Pseudo Random] Agregar integración                                                            | Integraciones |
+| 38  | [Pseudo Random] Agregar navegación                                                             | Navegación    |
+| 41  | [Pseudo Random] Agregar navegación inválida                                                    | Navegación    |
+| 44  | [Pseudo Random] Agregar a un post un author inexistente                                        | Posts         |
+| 47  | [Pseudo Random] Agregarle canonical URL de metadata inválida a un post                         | Posts         |
+| 50  | [Pseudo Random] Agregarle canonical URL de metadata válida a un post                           | Posts         |
+| 53  | [Pseudo Random] Editar un post con hora de publicación inválida                                | Posts         |
+| 56  | [Pseudo Random] Editar un post con hora de publicación válida                                  | Posts         |
+| 59  | [Pseudo Random] Crear member inválido                                                          | Members       |
+| 62  | [Pseudo Random] Crear member válido                                                            | Members       |
+| 65  | [Pseudo Random] Staff invite people inválido                                                   | Members       |
+| 68  | [Pseudo Random] Staff invite people válido                                                     | Members       |
+| 71  | [Pseudo Random] Agregar una bio válida                                                         | Profile       |
+| 74  | [Pseudo Random] Agregar una bio inválida                                                       | Profile       |
+| 77  | [Pseudo Random] Buscar en el sitio una página aleatoria                                        | Pages         |
+| 80  | [Pseudo Random] Ingresar meta title inválido en general settings                               | Settings      |
+| 83  | [Pseudo Random] Crear Page válida                                                              | Pages         |
+| 86  | [Pseudo Random] Crear Post válido                                                              | Pages         |
+| 89  | [Pseudo Random] Editar Page con título de más de 255 caracteres                                | Pages         |
+| 92  | [Pseudo Random] Editar Post con Excerpt de más de 301 caracteres                               | Posts         |
+| 95  | [Pseudo Random] Agregar code injection válido en header desde la configuración de un post      | Code Injection|
+| 98  | [Pseudo Random] Editar metadata de general settings (Validation Error)                         | Settings      |
+| 101 | [Pseudo Random] Editar metadata de general settings (Meta description excede 1000 caracteres ) | Settings      |
+| 104 | [Pseudo Random] Editar link de facebook de general settings válido                             | Settings      |
+| 107 | [Pseudo Random] Editar link de facebook de general settings inválido                           | Settings      |
+| 110 | [Pseudo Random] Editar usuario de twitter en general settings válido                           | Settings      |
+| 113 | [Pseudo Random] Editar usuario de twitter en general settings inválido                         | Settings      |
+| 116 | [Pseudo Random] Crear post con metatitle inválido                                              | Posts         |
 
 #### Pool de datos aleatorio
 Para la generación de datos aleatorios, se utilizó datos de faker, provistas propiamente por faker.js.
