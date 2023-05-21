@@ -115,7 +115,8 @@ Para la generación de datos a-priori, se utilizaron la creación arreglos de da
 | 118 | [A Priori] Login con credenciales válidas                                                 |
 
 #### Pool de datos (pseudo) aleatorio dinámico
-Para la generación de datos pseudo aleatorios, se utilizó principalmente la herramienta Mockaroo y su respectiva librería para usar en node.js.
+Para la generación de datos pseudo aleatorios, se utilizó principalmente la herramienta Mockaroo y su respectiva librería para usar en node.js. 
+El API de Mockaroo permite generar datos realistas, lo que ahorra tiempo y esfuerzo en la creación manual de conjuntos de datos de prueba. Además, es flexible y se integra fácilmente en flujos de trabajo. También ofrece opciones de personalización para adaptarse a los requisitos específicos de cada escenario.
 
 | ID  | ESCENARIO                                                                                      |
 | :-- | :--------------------------------------------------------------------------------------------- |
@@ -161,6 +162,7 @@ Para la generación de datos pseudo aleatorios, se utilizó principalmente la he
 
 #### Pool de datos aleatorio
 Para la generación de datos aleatorios, se utilizó datos de faker, provistas propiamente por faker.js.
+Faker permite simular datos realistas y variados. Los datos generados con Faker son aleatorios pero siguen patrones y formatos coherentes, lo que facilita la creación de casos de prueba. Además, Faker proporciona una amplia gama de opciones para generar datos en diferentes idiomas, regiones y categorías.
 
 | ID  | ESCENARIO                                                                               |
 | :-- | :-------------------------------------------------------------------------------------- |
