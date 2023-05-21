@@ -69,9 +69,9 @@ Para la mayoría de los escenarios se trabajaron técnicas de generación de dat
 
 #### Pool de datos a-priori
 
-Para la generación de datos a-priori, se utilizaron la creación arreglos de datos previamente construidos para los diferentes escenarios de prueba que se iban a realizar con esta técnica.
+Para la generación de datos a-priori, se utilizó la creación de conjuntos de datos previamente construidos para los diferentes escenarios de prueba que se iban a realizar con esta técnica. Los casos específicos realizados con esta técnica son los siguientes:
 
-| ID  | ESCENARIO                                                                                 |
+| ID  | CASO|
 | :-- | :---------------------------------------------------------------------------------------- |
 | 1   | [A Priori] Login con ambas credenciales inválidas                                         |
 | 4   | [A Priori] Login con correo válido, password inválida                                     |
@@ -115,10 +115,10 @@ Para la generación de datos a-priori, se utilizaron la creación arreglos de da
 | 118 | [A Priori] Login con credenciales válidas                                                 |
 
 #### Pool de datos (pseudo) aleatorio dinámico
-Para la generación de datos pseudo aleatorios, se utilizó principalmente la herramienta Mockaroo y su respectiva librería para usar en node.js. 
-El API de Mockaroo permite generar datos realistas, lo que ahorra tiempo y esfuerzo en la creación manual de conjuntos de datos de prueba. Además, es flexible y se integra fácilmente en flujos de trabajo. También ofrece opciones de personalización para adaptarse a los requisitos específicos de cada escenario.
+Para la generación de datos pseudo aleatorios, se utilizó la herramienta Mockaroo donde se crearon esquemas y endpoints de la API para cada uno de los casos de prueba trabajados con esta técnica. 
+El API de Mockaroo permite generar datos realistas, lo que ahorra tiempo y esfuerzo en la creación manual de conjuntos de datos de prueba. Además, es flexible y se integra fácilmente en flujos de trabajo. También ofrece opciones de personalización para adaptarse a los requisitos específicos de cada escenario, con lo cual nos permite establecer las reglas de cada caso para que cumpla con lo requerido por el contexto. Los casos de prueba que trabajaron un pool de datos pseudo aleatorio fueron:
 
-| ID  | ESCENARIO                                                                                      |
+| ID  | CASO|
 | :-- | :--------------------------------------------------------------------------------------------- |
 | 2   | [Pseudo Random] Login con ambas credenciales inválidas                                         |
 | 5   | [Pseudo Random] Login con correo válido, password inválida                                     |
@@ -162,7 +162,7 @@ El API de Mockaroo permite generar datos realistas, lo que ahorra tiempo y esfue
 
 #### Pool de datos aleatorio
 Para la generación de datos aleatorios, se utilizó datos de faker, provistas propiamente por faker.js.
-Faker permite simular datos realistas y variados. Los datos generados con Faker son aleatorios pero siguen patrones y formatos coherentes, lo que facilita la creación de casos de prueba. Además, Faker proporciona una amplia gama de opciones para generar datos en diferentes idiomas, regiones y categorías.
+Faker permite simular datos realistas y variados. Los datos generados con Faker son aleatorios pero siguen patrones y formatos coherentes, lo que facilita la creación de casos de prueba. Además, Faker proporciona una amplia gama de opciones para generar datos en diferentes idiomas, regiones y categorías. Sin embargo, cabe resaltar que a pesar de que los datos sigan patrones coherentes, puede llegar a darse la posibilidad que se genere un dato inválido ya que no tenemos mayor control (adicional a la categoría) sobre los datos producidos. Los casos que trabajaron la técnica de generación de datos aleatoria fueron:
 
 | ID  | ESCENARIO                                                                               |
 | :-- | :-------------------------------------------------------------------------------------- |
