@@ -61,3 +61,12 @@
 - Crea una gran cantidad de archivos de imagen, lo que puede ocupar mucho espacio en el disco duro y aumentar el tiempo de ejecución de las pruebas. 
 - Posible necesidad de herramientas adicionales para poder ver las diferencias entre las imágenes. 
 - El proceso de comparación de imágenes puede ser lento en proyectos grandes con muchas páginas y/o elementos visuales complejos. 
+
+## Estrategias usadas
+
+Para el ejercicio de esta semana se plantearon 120 escenarios realizados con la herramienta de automatización Cypress con una distribución de técnicas de generación de datos, buscando utilizar las técnicas A-priori, Pseudo Random y Random, a continuación se detalla la distribución de escenarios utilizados:
+
+#### Pool de datos a-priori
+
+Para la generación de datos a-priori, se utilizó la creación arreglos de datos previamente construidos para los diferentes escenarios de prueba que se iban a realizar con esta técnica.
+
