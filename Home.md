@@ -62,9 +62,9 @@
 - Posible necesidad de herramientas adicionales para poder ver las diferencias entre las imágenes. 
 - El proceso de comparación de imágenes puede ser lento en proyectos grandes con muchas páginas y/o elementos visuales complejos. 
 
-## Estrategias usadas
+## Estrategias de Generación de Datos
 
-Para el ejercicio de esta semana se plantearon 120 casos de prueba que vienen de 40 escenarios previamente diseñados los cuales fueron realizados con la herramienta de automatización Cypress. 
+Para el ejercicio de la semana 7 se plantearon 120 casos de prueba que vienen de 40 escenarios previamente diseñados los cuales fueron realizados con la herramienta de automatización Cypress. 
 Para la mayoría de los escenarios se trabajaron técnicas de generación de datos, buscando utilizar las técnicas A-priori, Pseudo Random y Random, a continuación se detalla la distribución de escenarios utilizados:
 
 #### Pool de datos a-priori
