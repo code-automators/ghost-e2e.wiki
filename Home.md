@@ -127,6 +127,7 @@ Un ejemplo de cómo se ve uno de los muchos esquemas trabajados en esta técnica
 
 ![image](https://github.com/code-automators/ghost-e2e/assets/31524106/d49f8acb-4849-470d-9218-654a65bf1368)
 
+*NOTA IMPORTANTE:* El key de Mockaroo tiene un límite de 200 usos diarios, es posible que si intentan ejecutar todas las pruebas al tiempo se bloquee el API de Mockaroo, impidiendo generar más datos y fallando así las pruebas.
 
 Los casos de prueba que trabajaron un pool de datos pseudo aleatorio fueron:
 
