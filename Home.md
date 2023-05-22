@@ -103,7 +103,7 @@ Los casos específicos realizados con esta técnica son los siguientes:
 | 79  | [A Priori] Ingresar meta title inválido en general settings                               | Settings      |
 | 82  | [A Priori] Crear Page válida                                                              | Pages         |
 | 85  | [A Priori] Crear Post válido                                                              | Posts         |
-| 88  | [A Priori] Editar Page con título de más de 255 caracteres                                | Pages         |
+| 88  | [A Priori] Crear post con metatitle válido                                                | Pages         |
 | 91  | [A Priori] Editar Post con Excerpt de más de 301 caracteres                               | Post          |
 | 94  | [A Priori] Agregar code injection válido en header desde la configuración de un post      | Code Injection|
 | 97  | [A Priori] Ingresar meta title válido en general settings                                 | Settings      |
@@ -161,8 +161,8 @@ Los casos de prueba que trabajaron un pool de datos pseudo aleatorio fueron:
 | 80  | [Pseudo Random] Ingresar meta title inválido en general settings                               | Settings      |
 | 83  | [Pseudo Random] Crear Page válida                                                              | Pages         |
 | 86  | [Pseudo Random] Crear Post válido                                                              | Pages         |
-| 89  | [Pseudo Random] Editar Page con título de más de 255 caracteres                                | Pages         |
-| 92  | [Pseudo Random] Editar Post con Excerpt de más de 301 caracteres                               | Posts         |
+| 89  | [Pseudo Random] Crear post con metatitle válido                                                | Pages         |
+| 92  | [Pseudo Random] Crear post con metatitle válido                                                | Posts         |
 | 95  | [Pseudo Random] Agregar code injection válido en header desde la configuración de un post      | Code Injection|
 | 98  | [Pseudo Random] Ingresar meta title válido en general settings                                 | Settings      |
 | 101 | [Pseudo Random] Editar metadata de general settings (Meta description excede 1000 caracteres ) | Settings      |
@@ -207,7 +207,7 @@ Faker permite simular datos realistas y variados. Los datos generados con Faker 
 | 81  | [Random] Ingresar meta title inválido en general settings                               | Settings      |
 | 84  | [Random] Crear Page válida                                                              | Pages         |
 | 87  | [Random] Crear Post válido                                                              | Posts         |
-| 90  | [Random] Editar Page con título de más de 255 caracteres                                | Pages         |
+| 90  | [Random] Crear post con metatitle válido                                                | Pages         |
 | 93  | [Random] Editar Post con Excerpt de más de 301 caracteres                               | Posts         |
 | 96  | [Random] Agregar code injection válido en header desde la configuración de un post      | Code Injection|
 | 99  | [Random] Ingresar meta title válido en general settings                                 | Settings      |
