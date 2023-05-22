@@ -106,7 +106,7 @@ Los casos específicos realizados con esta técnica son los siguientes:
 | 88  | [A Priori] Editar Page con título de más de 255 caracteres                                | Pages         |
 | 91  | [A Priori] Editar Post con Excerpt de más de 301 caracteres                               | Post          |
 | 94  | [A Priori] Agregar code injection válido en header desde la configuración de un post      | Code Injection|
-| 97  | [A Priori] Editar metadata de general settings (Validation Error)                         | Settings      |
+| 97  | [A Priori] Ingresar meta title válido en general settings                                 | Settings      |
 | 100 | [A Priori] Editar metadata de general settings (Meta description excede 1000 caracteres ) | Settings      |
 | 103 | [A Priori] Editar link de facebook de general settings válido                             | Settings      |
 | 106 | [A Priori] Editar link de facebook de general settings inválido                           | Settings      |
@@ -164,7 +164,7 @@ Los casos de prueba que trabajaron un pool de datos pseudo aleatorio fueron:
 | 89  | [Pseudo Random] Editar Page con título de más de 255 caracteres                                | Pages         |
 | 92  | [Pseudo Random] Editar Post con Excerpt de más de 301 caracteres                               | Posts         |
 | 95  | [Pseudo Random] Agregar code injection válido en header desde la configuración de un post      | Code Injection|
-| 98  | [Pseudo Random] Editar metadata de general settings (Validation Error)                         | Settings      |
+| 98  | [Pseudo Random] Ingresar meta title válido en general settings                                 | Settings      |
 | 101 | [Pseudo Random] Editar metadata de general settings (Meta description excede 1000 caracteres ) | Settings      |
 | 104 | [Pseudo Random] Editar link de facebook de general settings válido                             | Settings      |
 | 107 | [Pseudo Random] Editar link de facebook de general settings inválido                           | Settings      |
@@ -210,7 +210,7 @@ Faker permite simular datos realistas y variados. Los datos generados con Faker 
 | 90  | [Random] Editar Page con título de más de 255 caracteres                                | Pages         |
 | 93  | [Random] Editar Post con Excerpt de más de 301 caracteres                               | Posts         |
 | 96  | [Random] Agregar code injection válido en header desde la configuración de un post      | Code Injection|
-| 99  | [Random] Editar metadata de general settings (Validation Error)                         | Settings      |
+| 99  | [Random] Ingresar meta title válido en general settings                                 | Settings      |
 | 102 | [Random] Editar metadata de general settings (Meta description excede 1000 caracteres ) | Settings      |
 | 105 | [Random] Editar link de facebook de general settings válido                             | Settings      |
 | 108 | [Random] Editar link de facebook de general settings inválido                           | Settings      |
