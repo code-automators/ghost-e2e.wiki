@@ -1,6 +1,34 @@
 # Pruebas automatizadas con Cypress y Kraken
 ¡Bienvenidos a la Wiki de pruebas automatizadas E2E para la aplicación Ghost! En esta wiki encontrarás información detallada sobre las pruebas automatizadas realizadas en la aplicación Ghost, utilizando dos herramientas populares de pruebas E2E: Cypress y Kraken. En total, se llevaron a cabo 50 escenarios de prueba, 30 utilizando Cypress y 20 utilizando Kraken, para asegurar que la aplicación Ghost funcione de manera óptima y libre de errores. De los 20 escenarios realizados con Cypress inicialmente, 10 fueron modificados para la versión de Ghost 4.44.0 y posteriormente para realizar Visual Regression Testing entre versiones.
 
+## Pros y contras de cada herramienta de reconocimiento
+
+### Monkey Cypress
+#### Pros
+- Son pruebas económicas y rápidas. 
+- Puede detectar errores que pasarían desapercibidos en otras pruebas. 
+- Puede generar varias entradas y escenarios de uso. 
+- No se requiere una planificación exhaustiva para probar. 
+
+#### Contras
+- No da resultados muy dicientes en cuanto a su funcionamiento se refiere. 
+- Solo detecta errores superficiales y no profundiza en ellos. 
+- No puede reemplazarse por pruebas detalladas y bien definidas. 
+- Alta cantidad de eventos inválidos o inexistentes. 
+- Bajo nivel de cobertura de la aplicación analizada. 
+
+### RIPuppet 
+#### Pros
+- Facilidad en la instalación. 
+- Ejecución en varios navegadores. 
+- Facilidad en la extracción de la información. 
+- Automatizar pruebas repetitivas. 
+- Facilidad en el descubrimiento de nuevas vistas. 
+
+#### Contras
+- Consumo de memoria y recursos del sistema. 
+- Ejecución lenta de las herramientas. 
+
 ## Pros y contras de cada herramienta E2E
 
 ### Cypress
