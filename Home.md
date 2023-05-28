@@ -2,6 +2,7 @@
 ¡Bienvenidos a la Wiki de pruebas automatizadas E2E para la aplicación Ghost! En esta wiki encontrarás información detallada sobre las pruebas automatizadas realizadas en la aplicación Ghost, utilizando dos herramientas populares de pruebas E2E: Cypress y Kraken. En total, se llevaron a cabo 50 escenarios de prueba, 30 utilizando Cypress y 20 utilizando Kraken, para asegurar que la aplicación Ghost funcione de manera óptima y libre de errores. De los 20 escenarios realizados con Cypress inicialmente, 10 fueron modificados para la versión de Ghost 4.44.0 y posteriormente para realizar Visual Regression Testing entre versiones.
 
 ## Documentos de la estrategia de pruebas final
+- [Video de la estrategia](https://www.youtube.com/watch?v=W0yTco48mOY)
 - [Documento](https://github.com/code-automators/ghost-e2e/blob/main/documents/EstrategiaFinal.pdf)
 - [Inventario de Pruebas](https://github.com/code-automators/ghost-e2e/blob/main/documents/inventario-pruebas-exploratorias.xlsx)
 
